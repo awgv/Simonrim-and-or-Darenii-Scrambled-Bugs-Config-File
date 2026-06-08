@@ -51,7 +51,7 @@
 		"reflectDamage":						true,	/* Reflect any amount of damage. */
 		"scrollExperience":						true,	/* Earn experience when using scrolls. */
 		"staffExperience":						true,	/* Earn experience when using staves. */
-		"staffExperienceIgnoreEnchantmentCost":	false,	/* Ignore enchantment cost when earning experience using staves. */
+		"staffExperienceIgnoreEnchantmentCost":	true,	/* Ignore enchantment cost when earning experience using staves. */
 		"steepSlopes":							false	/* Move slower on slopes than on flat surfaces. Requires the Movement Speed fix in Bug Fixes SSE. */
 	}
 }
